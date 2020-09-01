@@ -5,7 +5,7 @@
 :sectnums:
 :toc-title: Table of Content 
 :toclevels: 3
-:toc: left
+:toc: macro
 :doctype: book
 
 
